@@ -178,7 +178,9 @@
       icon: {
         show: place.with(dx: 0.5em, dy: 3em)
         set text(palette.zh)
-        show: link.with("https://typst-doc-cn.github.io/guide/")
+        // To circumvent the limitation of `mirror-link` inside `html.frame`,
+        // use a mirror site rather than the default site.
+        show: link.with("https://typst.dev/guide/")
         text(2em, weight: "black")[中文]
         [ *(zh)*]
       },
