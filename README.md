@@ -27,7 +27,7 @@
 
 ## 许可证
 
-代码根据 Apache-2.0 授权。内容根据 [CC BY-NC-SA 4.0][cc-by-nc-sa] 授权。
+代码按 Apache-2.0 授权，内容按 [CC BY-NC-SA 4.0][cc-by-nc-sa] 授权，但 [Notice](./NOTICE.md) 中列出的文件除外。
 
 [![CC BY-NC-SA 4.0][cc-by-nc-sa-image]][cc-by-nc-sa]
 

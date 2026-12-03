@@ -97,6 +97,9 @@
       return it
     }
 
+    // Note that `html.a` does not work inside `html.frame`.
+    // This situation is quite rare at present, so it will not be dealt with.
+    // If necessary, prefer a mirror site over the default site in `html.frame`.
     html.a(href: mirrored, it.body)
   }
   body

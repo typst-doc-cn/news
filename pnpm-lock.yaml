@@ -9,8 +9,8 @@ importers:
   .:
     devDependencies:
       '@myriaddreamin/typst-ts-node-compiler':
-        specifier: 0.7.0
-        version: 0.7.0
+        specifier: 0.8.0-rc4
+        version: 0.8.0-rc4
       '@types/glob-watcher':
         specifier: ^5.0.5
         version: 5.0.5
@@ -32,78 +32,78 @@ importers:
 
 packages:
 
-  '@myriaddreamin/typst-ts-node-compiler-android-arm-eabi@0.7.0':
-    resolution: {integrity: sha512-25gKyErQai/u/EWBOSSZvV0rFfSL4tqHgYEyd4rZPXSHMpkvvgPmfA/Ees8InB1nnPV9Jlu9r0sftV6oiccprg==}
+  '@myriaddreamin/typst-ts-node-compiler-android-arm-eabi@0.8.0-rc4':
+    resolution: {integrity: sha512-c6yf++kWaK9K+FTmXniFhdRBjtpDJKC+RXxEaty+aQ+SL0RPKG33uigZsUOty/C861x5NZWNLef6A+jDAxoZVw==}
     engines: {node: '>= 10'}
     cpu: [arm]
     os: [android]
 
-  '@myriaddreamin/typst-ts-node-compiler-android-arm64@0.7.0':
-    resolution: {integrity: sha512-CT3Ukt3E0FugdnjfEpmmxudre6kmJzbURVFGTYGEvFQbTMsIwnxGx6Z/9gVPe6V8oLO+5pa8aSkhOQaGdEQw1g==}
+  '@myriaddreamin/typst-ts-node-compiler-android-arm64@0.8.0-rc4':
+    resolution: {integrity: sha512-FTtCyIl8ADr9tp+9SLz9vSRsBdk+hXK6/Rx2KrvPo8lvtQ/juAjmaSfA39JiZZEyJn0Xr6aQbrGZBxc/P6GjZg==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [android]
 
-  '@myriaddreamin/typst-ts-node-compiler-darwin-arm64@0.7.0':
-    resolution: {integrity: sha512-UAbhhUtUaJn7t6KyOgomUKUQWbjh8ycleJX6nPTqhKHvKqA9Py0c3Tvd1CLBrAj6lPl3TOz3pcjNMO0xy8/rjg==}
+  '@myriaddreamin/typst-ts-node-compiler-darwin-arm64@0.8.0-rc4':
+    resolution: {integrity: sha512-/drEeMFSxTFtYAvYENd+Ow9DdcsjLTTm+EiUS9WQOr5rcAxjYMTzjG9PjYPNMoKMeVNQt+kgdakQIRnTLstl3Q==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [darwin]
 
-  '@myriaddreamin/typst-ts-node-compiler-darwin-x64@0.7.0':
-    resolution: {integrity: sha512-oIGYODTlQdEZoJLvH44F906hLLZhICfxkFnkMU0hCYUAmmNlTK6SCP1SYb/kmwMgUSXz/aO9iT50w/DKDG/cww==}
+  '@myriaddreamin/typst-ts-node-compiler-darwin-x64@0.8.0-rc4':
+    resolution: {integrity: sha512-MyCjg3jndVcGDXtaTicaQ+p34mCkrpvf9pHzIUOoXgPV3VxxG6s3aO06srkGQ6LG1HelAzx6GGeGwTtTyUSVrg==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [darwin]
 
-  '@myriaddreamin/typst-ts-node-compiler-linux-arm-gnueabihf@0.7.0':
-    resolution: {integrity: sha512-/RF/4F1BSpMRyIVFiyEgLRGygprjrptRRhB7ocbtOG+qEJphMpaqtETlDiQ4AJVGiFFWiQv8ahJsfYftMJeZAQ==}
+  '@myriaddreamin/typst-ts-node-compiler-linux-arm-gnueabihf@0.8.0-rc4':
+    resolution: {integrity: sha512-4c8yXXXRnqVE5T6iId3O76Tr0jKO5lGVGu9c6TlXWHfGVaV6Caa45F9DMJCwBuL0kZZnMX9GWlL8sZ9PmQ93BQ==}
     engines: {node: '>= 10'}
     cpu: [arm]
     os: [linux]
 
-  '@myriaddreamin/typst-ts-node-compiler-linux-arm64-gnu@0.7.0':
-    resolution: {integrity: sha512-wYC/lfxWW14sbWmtT1u2maLjV7ifF7BuPbRFZYFb6fuxJJP12Xm212PTSz/ZHAcpX9H2bWIOFKVPJkeHHDZeSg==}
+  '@myriaddreamin/typst-ts-node-compiler-linux-arm64-gnu@0.8.0-rc4':
+    resolution: {integrity: sha512-PXEHksBwP/8FdJxGg9WGcBBfPqctd6C0kSSRSLHZ3xzuIHAmDx2Vgk8K/f1tKKfKdRBSm1RFS3EI3NqIcbY9UQ==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@myriaddreamin/typst-ts-node-compiler-linux-arm64-musl@0.7.0':
-    resolution: {integrity: sha512-pIfvHLJCf9Kr1RM0F6gXv6ceHuRXfr1TlgGpAM2yUcq6YLF6YAW+bybzKqzl4pR/Vv7n6tHRxFs5qGaiO/h6Qw==}
+  '@myriaddreamin/typst-ts-node-compiler-linux-arm64-musl@0.8.0-rc4':
+    resolution: {integrity: sha512-GQEKvd9RkMX0PrF2S951LnbpDE6v0/71F2u/Hj90KjEj1nBG50u8ykUXlwTrzDMEZ0t+lEIMr76ZRhP2eU3tGQ==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@myriaddreamin/typst-ts-node-compiler-linux-x64-gnu@0.7.0':
-    resolution: {integrity: sha512-Q+ywVMYaxrS7u+PBuCwi9p+lSBpQ3YNkoXKDiS2mMdRka8ddurt5tJvuR0I1ku0bsXTR1/u4IsLwyyHWpKqUuw==}
+  '@myriaddreamin/typst-ts-node-compiler-linux-x64-gnu@0.8.0-rc4':
+    resolution: {integrity: sha512-G0Ih78mTV8WvRKuPWzzHr7x3lVWahOCckqlCOR3qja6C5G0bfqxLnEDsNrjyA34uesiuXWcwpAviVZm0TWsbvA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@myriaddreamin/typst-ts-node-compiler-linux-x64-musl@0.7.0':
-    resolution: {integrity: sha512-TTU41wdtp/AnKWAcTPx5tZlMCX0iwyT++pcmxRUkOBr3zaFK0tyD2YG/LbpWEoJIGpX/3Y6DyH+dtDTAp8RKYQ==}
+  '@myriaddreamin/typst-ts-node-compiler-linux-x64-musl@0.8.0-rc4':
+    resolution: {integrity: sha512-a7vaSQBIkeJOku8U0V/ew9AAeisBEN2gJgdDF41Do/3Z/58tjCIwE2pVxnN7qwK2pz1iHQEfY/oa4kPjPye/MA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@myriaddreamin/typst-ts-node-compiler-win32-arm64-msvc@0.7.0':
-    resolution: {integrity: sha512-/bgoB2Z2LmmgcXeF6tEoHkNluGqeh9qKM8xOYajpsd8aEb9Z+05YlPTZhsdLHFVp+SBHvM8Dh3Dtg5fwpkPbfw==}
+  '@myriaddreamin/typst-ts-node-compiler-win32-arm64-msvc@0.8.0-rc4':
+    resolution: {integrity: sha512-BnSlrdzMj2SIRDoQbGxE8qvE3Gd6QuvVzzEh4vH+YQfYRClA4z6z8ziOifcmR60A4oWl/yYPWlvl5Ru51OBs0w==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [win32]
 
-  '@myriaddreamin/typst-ts-node-compiler-win32-x64-msvc@0.7.0':
-    resolution: {integrity: sha512-6dteoOBTeOwrHPDU69W25nTZM4V3+hjdT6JnjOrcdtUWqDBwrEMtNwoxZOMUz5VRvtlguvLjjdfbTc2TgBdqBg==}
+  '@myriaddreamin/typst-ts-node-compiler-win32-x64-msvc@0.8.0-rc4':
+    resolution: {integrity: sha512-OiIWg/F+25NropUe3GirCYhO5thXDUJ3hceFyhPfB/kHiMRong79TcJzgsgpGgUCVuVTHQV3MNmkf3v9UcV4kw==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [win32]
 
-  '@myriaddreamin/typst-ts-node-compiler@0.7.0':
-    resolution: {integrity: sha512-snM2byzDcqqQbT6FiGeCgkbviJkxsuaUS/x2RiLoMngFC3UEiciM4LcUKDcIygsH70TroRLPzPIevF0LNGBJNA==}
+  '@myriaddreamin/typst-ts-node-compiler@0.8.0-rc4':
+    resolution: {integrity: sha512-GE/UvfzsjzrYfpv25qGxtdBjDriEBnMFkKKbRfgeDjbBPE3O9nrwrIF50qVMOBEufuXCCmu6eRsG0Ce47AMR3A==}
     engines: {node: '>= 10'}
 
   '@types/glob-watcher@5.0.5':
@@ -404,52 +404,52 @@ packages:
 
 snapshots:
 
-  '@myriaddreamin/typst-ts-node-compiler-android-arm-eabi@0.7.0':
+  '@myriaddreamin/typst-ts-node-compiler-android-arm-eabi@0.8.0-rc4':
     optional: true
 
-  '@myriaddreamin/typst-ts-node-compiler-android-arm64@0.7.0':
+  '@myriaddreamin/typst-ts-node-compiler-android-arm64@0.8.0-rc4':
     optional: true
 
-  '@myriaddreamin/typst-ts-node-compiler-darwin-arm64@0.7.0':
+  '@myriaddreamin/typst-ts-node-compiler-darwin-arm64@0.8.0-rc4':
     optional: true
 
-  '@myriaddreamin/typst-ts-node-compiler-darwin-x64@0.7.0':
+  '@myriaddreamin/typst-ts-node-compiler-darwin-x64@0.8.0-rc4':
     optional: true
 
-  '@myriaddreamin/typst-ts-node-compiler-linux-arm-gnueabihf@0.7.0':
+  '@myriaddreamin/typst-ts-node-compiler-linux-arm-gnueabihf@0.8.0-rc4':
     optional: true
 
-  '@myriaddreamin/typst-ts-node-compiler-linux-arm64-gnu@0.7.0':
+  '@myriaddreamin/typst-ts-node-compiler-linux-arm64-gnu@0.8.0-rc4':
     optional: true
 
-  '@myriaddreamin/typst-ts-node-compiler-linux-arm64-musl@0.7.0':
+  '@myriaddreamin/typst-ts-node-compiler-linux-arm64-musl@0.8.0-rc4':
     optional: true
 
-  '@myriaddreamin/typst-ts-node-compiler-linux-x64-gnu@0.7.0':
+  '@myriaddreamin/typst-ts-node-compiler-linux-x64-gnu@0.8.0-rc4':
     optional: true
 
-  '@myriaddreamin/typst-ts-node-compiler-linux-x64-musl@0.7.0':
+  '@myriaddreamin/typst-ts-node-compiler-linux-x64-musl@0.8.0-rc4':
     optional: true
 
-  '@myriaddreamin/typst-ts-node-compiler-win32-arm64-msvc@0.7.0':
+  '@myriaddreamin/typst-ts-node-compiler-win32-arm64-msvc@0.8.0-rc4':
     optional: true
 
-  '@myriaddreamin/typst-ts-node-compiler-win32-x64-msvc@0.7.0':
+  '@myriaddreamin/typst-ts-node-compiler-win32-x64-msvc@0.8.0-rc4':
     optional: true
 
-  '@myriaddreamin/typst-ts-node-compiler@0.7.0':
+  '@myriaddreamin/typst-ts-node-compiler@0.8.0-rc4':
     optionalDependencies:
-      '@myriaddreamin/typst-ts-node-compiler-android-arm-eabi': 0.7.0
-      '@myriaddreamin/typst-ts-node-compiler-android-arm64': 0.7.0
-      '@myriaddreamin/typst-ts-node-compiler-darwin-arm64': 0.7.0
-      '@myriaddreamin/typst-ts-node-compiler-darwin-x64': 0.7.0
-      '@myriaddreamin/typst-ts-node-compiler-linux-arm-gnueabihf': 0.7.0
-      '@myriaddreamin/typst-ts-node-compiler-linux-arm64-gnu': 0.7.0
-      '@myriaddreamin/typst-ts-node-compiler-linux-arm64-musl': 0.7.0
-      '@myriaddreamin/typst-ts-node-compiler-linux-x64-gnu': 0.7.0
-      '@myriaddreamin/typst-ts-node-compiler-linux-x64-musl': 0.7.0
-      '@myriaddreamin/typst-ts-node-compiler-win32-arm64-msvc': 0.7.0
-      '@myriaddreamin/typst-ts-node-compiler-win32-x64-msvc': 0.7.0
+      '@myriaddreamin/typst-ts-node-compiler-android-arm-eabi': 0.8.0-rc4
+      '@myriaddreamin/typst-ts-node-compiler-android-arm64': 0.8.0-rc4
+      '@myriaddreamin/typst-ts-node-compiler-darwin-arm64': 0.8.0-rc4
+      '@myriaddreamin/typst-ts-node-compiler-darwin-x64': 0.8.0-rc4
+      '@myriaddreamin/typst-ts-node-compiler-linux-arm-gnueabihf': 0.8.0-rc4
+      '@myriaddreamin/typst-ts-node-compiler-linux-arm64-gnu': 0.8.0-rc4
+      '@myriaddreamin/typst-ts-node-compiler-linux-arm64-musl': 0.8.0-rc4
+      '@myriaddreamin/typst-ts-node-compiler-linux-x64-gnu': 0.8.0-rc4
+      '@myriaddreamin/typst-ts-node-compiler-linux-x64-musl': 0.8.0-rc4
+      '@myriaddreamin/typst-ts-node-compiler-win32-arm64-msvc': 0.8.0-rc4
+      '@myriaddreamin/typst-ts-node-compiler-win32-x64-msvc': 0.8.0-rc4
 
   '@types/glob-watcher@5.0.5':
     dependencies:
