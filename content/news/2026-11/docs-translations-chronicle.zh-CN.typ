@@ -148,3 +148,8 @@
 中文社区虽然形成很早，但一直没有图标。大家#link("https://github.com/typst-doc-cn/guide/discussions/85")[曾经讨论过数次]，但至今没有结果。
 
 另外，除了本文介绍的这种系统性文档，其实还有零散问答集合与只针对个别主题的文档，例如 #link("https://sitandr.github.io/typst-examples-book/book/")[Typst Examples Book]、中文社区导航站的#link("https://typst-doc-cn.github.io/guide/FAQ.html")[常见问题集合]、关于设置中文字体的#link("https://ydx-2147483647.github.io/typst-set-font/")[typst-set-font]。
+
+
+---
+
+_#link("https://forum.typst.app/u/y.d.x")[Y.D.X.] 后来将本页#link("https://forum.typst.app/t/a-chronicle-of-typst-documentation-translations/10330")[转发]到了论坛。_

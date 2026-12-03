@@ -904,3 +904,7 @@ The Japanese community has been the most diligent in translating. Just look at t
 The Chinese community formed very early, but it still has no logo. People #link("https://github.com/typst-doc-cn/guide/discussions/85")[have discussed it again and again], but consensus was never reached.
 
 Besides the systematic documentation covered in this article, there are also Q&A collections and documentation on individual topics. Examples include the #link("https://sitandr.github.io/typst-examples-book/book/")[Typst Examples Book], the #link("https://typst-doc-cn.github.io/guide/FAQ.html")[FAQ collection] on the Chinese community's guide site, and #link("https://ydx-2147483647.github.io/typst-set-font/")[typst-set-font] about configuring Chinese fonts.
+
+---
+
+_This page was later #link("https://forum.typst.app/t/a-chronicle-of-typst-documentation-translations/10330")[forwarded] to the forum by #link("https://forum.typst.app/u/y.d.x")[Y.D.X.]._
