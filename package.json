@@ -26,6 +26,6 @@
     "concurrently": "^10.0.5",
     "es-toolkit": "^1.54.0",
     "glob-watcher": "^6.0.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
