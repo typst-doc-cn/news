@@ -23,7 +23,7 @@
     "@myriaddreamin/typst-ts-node-compiler": "0.8.0-rc4",
     "@types/glob-watcher": "^5.0.5",
     "@types/node": "^26.6.12",
-    "concurrently": "^10.0.5",
+    "concurrently": "^10.1.0",
     "es-toolkit": "^1.54.0",
     "glob-watcher": "^6.0.0",
     "typescript": "^7.1.2"
